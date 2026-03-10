@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Cleaning Service - Dust-N-Shine, LLC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="promo">Save 50% on Home Cleaning Service this month.</div>
+
+    <main class="hero">
+        <header class="nav">
+            <div class="logo">Dust-N-Shine, LLC</div>
+
+            <nav class="menu-wrap" aria-label="Main">
+                <ul class="menu">
+                    <li><a href="index.html"><span class="nav-ico">⌂</span>Home</a></li>
+                    <li><a href="booking.html"><span class="nav-ico">✓</span>Booking</a></li>
+                    <li><a href="contact.html"><span class="nav-ico">i</span>Contact</a></li>
+                </ul>
+            </nav>
+
+            <details class="mobile-nav">
+                <summary>Menu</summary>
+                <div class="mobile-nav-panel">
+                    <a href="index.html">Home</a>
+                    <a href="booking.html">Booking</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </details>
+        </header>
+
+        <section class="booking-section">
+            <div class="booking-wrap">
+                <h1>Book Your <span>Cleaning Service</span></h1>
+                <p>Schedule your professional cleaning service with Dust-N-Shine today.</p>
+
+                <form class="booking-form" action="#" method="post">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Service Type</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select Service</option>
+                            <option value="residential">Residential Cleaning</option>
+                            <option value="deep">Deep House Cleaning</option>
+                            <option value="move">Move-In/Move-Out Cleaning</option>
+                            <option value="office">Office Cleaning</option>
+                            <option value="construction">Construction Cleaning</option>
+                            <option value="power">Power Washing</option>
+                            <option value="eco">Eco/Green Cleaning</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="time">Preferred Time</label>
+                        <select id="time" name="time" required>
+                            <option value="">Select Time</option>
+                            <option value="morning">Morning (8AM - 12PM)</option>
+                            <option value="afternoon">Afternoon (12PM - 5PM)</option>
+                            <option value="evening">Evening (5PM - 8PM)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Service Address</label>
+                        <textarea id="address" name="address" rows="3" placeholder="Enter full address" required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Additional Notes</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Any special instructions or requests"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Submit Booking Request</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-wrap">
+            <div class="footer-cta">
+                <h3>Book Now Online<br>with <span>Discount</span></h3>
+                <div class="footer-cta-row">
+                    <a href="booking.html" class="footer-pill">Booking Now</a>
+                    <p>Trusted by 1,800+ customers</p>
+                </div>
+            </div>
+
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <h4>Dust-N-Shine, LLC</h4>
+                    <p>3820 Herman Ave<br>San Diego, CA 92104</p>
+                    <p>Phone: (619) 719-1964</p>
+                    <div class="rating">⭐ 5.0 stars (15+ Google Reviews)</div>
+                    <div class="email-form">
+                        <input type="email" placeholder="Your Email Here" aria-label="Your Email Here">
+                        <span aria-hidden="true">→</span>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h5>Company</h5>
+                    <a href="index.html">Home</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="booking.html">Booking</a>
+                    <a href="#">Services</a>
+                    <a href="#">Latest Posts</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">Copyright © 2026</div>
+        </div>
+    </footer>
+</body>
+</html>
